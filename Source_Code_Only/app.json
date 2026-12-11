@@ -1,0 +1,76 @@
+{
+  "expo": {
+    "name": "Alpha Staff Portal",
+    "slug": "alpha-staff-portal",
+    "version": "1.1.0",
+    "orientation": "portrait",
+    "icon": "./assets/images/icon.png",
+    "scheme": "alphastaffportal",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "icon": "./assets/images/icon.png"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#173B70",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "package": "com.alphaschool.staffportal",
+      "versionCode": 3,
+      "backgroundColor": "#173B70",
+      "googleServicesFile": "./google-services.json"
+    },
+    "web": {
+      "output": "server",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#173B70",
+          "image": "./assets/images/alpha-school-logo.png",
+          "imageWidth": 250,
+          "dark": {
+            "backgroundColor": "#173B70",
+            "image": "./assets/images/alpha-school-logo.png"
+          }
+        }
+      ],
+      "expo-sharing",
+      "@react-native-community/datetimepicker",
+      [
+        "expo-notifications",
+        {
+          "color": "#173B70",
+          "defaultChannel": "alpha-general"
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    },
+    "description": "Official Alpha School CIT Nagar staff portal for administrators and teachers.",
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "c9ed0d8c-47b4-4d5a-ae50-cc0a7e99762f"
+      }
+    },
+    "owner": "skkbuildsstuff",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/c9ed0d8c-47b4-4d5a-ae50-cc0a7e99762f"
+    }
+  }
+}
