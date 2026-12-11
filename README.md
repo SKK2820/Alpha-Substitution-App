@@ -1,8 +1,8 @@
-# Alpha Staff Portal v1.0.0 — First Official Android Release
+# Alpha Staff Portal v1.1.0 — Official Android Release
 
-Introducing **Alpha Staff Portal**, the official Android application for Alpha School, CIT Nagar.
+Introducing **Alpha Staff Portal v1.1.0**, the official Android application for Alpha School, CIT Nagar.
 
-This is the first official mobile release of the Alpha Substitution Management System, bringing administrator and teacher functionality together in one application.
+This release builds upon the first official mobile version of the Alpha Substitution Management System, introducing an enhanced notification system, improved backend communication and greater reliability while preserving the existing substitution management functionality.
 
 ## 🚀 Features
 
@@ -26,6 +26,7 @@ This is the first official mobile release of the Alpha Substitution Management S
 - View personal absence history.
 - Access today's school-wide substitution list using the shared staff password.
 - Change personal login password.
+- Receive notifications about relevant school and timetable updates.
 
 ### Substitution Management
 - Preserves the existing Alpha substitution eligibility and ranking mechanism.
@@ -33,6 +34,23 @@ This is the first official mobile release of the Alpha Substitution Management S
 - Displays immediate visual conflict warnings on selection cards.
 - Supports editing eligible finalized substitutions.
 - Maintains existing absence and substitution relationships.
+- Improved reliability during absence recording, substitution preview and finalization.
+
+### 🔔 Notification System — New in v1.1.0
+- Dedicated in-app notification centre.
+- Push notifications through Android.
+- Notifications when teacher absences are recorded or deleted.
+- Notifications when substitution assignments are finalized.
+- Alerts when substitute teachers are reassigned.
+- Notifications for relevant teacher timetable and class-capability changes.
+- New teacher account creation notifications.
+- Security notifications for password changes.
+- Administrator activity alerts.
+- All, Unread and Read notification filters.
+- Mark individual notifications as read.
+- Mark all notifications as read.
+- Notification history and unread count.
+- Navigate to relevant application screens by tapping supported notifications.
 
 ### Reports & Exports
 - Export all absence records.
@@ -48,21 +66,24 @@ This is the first official mobile release of the Alpha Substitution Management S
 - Secure HTTPS communication.
 - Role-based administrator and teacher access.
 - Shared database between the web application and Android application.
+- Background notification processing.
+- Improved API request handling and backend reliability.
 
 ## 🎨 Application Identity
 - **Application:** Alpha Staff Portal
-- **Version:** 1.0.0
+- **Version:** 1.1.0
 - **Platform:** Android
 - **Package ID:** `com.alphaschool.staffportal`
 - **School:** Alpha School, CIT Nagar
 
 ## 📲 Installation
-1. Download `Alpha-Staff-Portal-v1.0.0.apk` from the release assets.
+1. Download `Alpha-Staff-Portal-v1.1.0.apk` from the release assets.
 2. Open the downloaded APK on your Android device.
 3. Allow installation when Android prompts you.
 4. Install and sign in using your existing Alpha credentials.
+5. Allow notification permissions to receive push notifications.
 
-An active internet connection is required to access the hosted application.
+An active internet connection is required to access the hosted application and receive server-generated updates.
 
 ---
 
